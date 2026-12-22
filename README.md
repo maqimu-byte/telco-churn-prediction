@@ -44,5 +44,5 @@ jupyter notebook
 Group project for MAI103 Data Science, Master of AI, Seneca Polytechnic (Fall 2026), by **Qianmeng (Laura) Ma**, **Tashrif Gani** and **David**.
 
 **My contributions**
-- **Milestone 4 (`02_modeling_and_evaluation.ipynb`):** I wrote this notebook in full: experimental design, the augmentation study, model tuning and the whole evaluation (threshold selection, train/CV/test comparison, bias–variance diagnosis, error analysis, robustness checks).
-- **Milestone 3 (`01_eda_and_preprocessing.ipynb`):** EDA and preprocessing, a team effort.
+- **Modelling and evaluation (`02_modeling_and_evaluation.ipynb`):** I wrote this notebook in full: experimental design, the augmentation study, model tuning and the whole evaluation (threshold selection, train/CV/test comparison, bias–variance diagnosis, error analysis, robustness checks).
+- **EDA and preprocessing (`01_eda_and_preprocessing.ipynb`):** a team effort.
